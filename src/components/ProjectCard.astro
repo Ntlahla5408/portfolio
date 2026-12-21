@@ -8,7 +8,10 @@ interface Props {
   description: string;
   role: string;
   technologies: string[];
-  href?: string;
+  links?: {
+  label: string;
+  url: string;
+}[];
 }
 
 const {
@@ -19,7 +22,7 @@ const {
   description,
   role,
   technologies,
-  href,
+  links,
 } = Astro.props;
 ---
 
@@ -49,11 +52,15 @@ const {
       ))}
     </div>
 
-    {href && (
-      <a href={href} target="_blank" rel="noopener noreferrer">
-        View project ↗
+{links && links.length > 0 && (
+  <div class="project-links">
+    {links.map((link) => (
+      <a href={link.url} target="_blank" rel="noopener noreferrer">
+        {link.label} ↗
       </a>
-    )}
+    ))}
+  </div>
+)}
   </div>
 </article>
 
@@ -144,14 +151,19 @@ const {
     font-size: 9px;
   }
 
-  .card-bottom a {
-    align-self: flex-start;
-    color: var(--color-accent);
-    font-size: 11px;
-  }
+  .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
 
-  .card-bottom a:hover {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
+.project-links a {
+  color: var(--color-accent);
+  font-size: 11px;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 </style>

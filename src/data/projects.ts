@@ -7,7 +7,10 @@ export interface Project {
   description: string;
   role: string;
   technologies: string[];
-  href?: string;
+ links?: {
+  label: string;
+  url: string;
+}[];
 }
 
 export const projects: Project[] = [
@@ -31,6 +34,16 @@ export const projects: Project[] = [
       "Yoco API",
       "Google Maps API",
     ],
+    links: [
+  {
+    label: "Visit website",
+    url: "https://grubnbite.com",
+  },
+  {
+    label: "Source code",
+    url: "https://github.com/Mega-X-Industries/GrabnBite",
+  },
+],
   },
   {
     number: "02",

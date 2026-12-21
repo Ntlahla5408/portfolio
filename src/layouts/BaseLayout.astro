@@ -3,6 +3,7 @@
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import "../styles/global.css";
+import SpeedInsights from "@vercel/speed-insights/astro";
 
 interface Props {
   title?: string;
@@ -36,5 +37,8 @@ const {
 
       <SiteFooter />
     </div>
+
+    <SpeedInsights />
+  </body>
   </body>
 </html>
