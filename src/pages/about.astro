@@ -1,0 +1,319 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="About — Ntlahla Nongciki"
+  description="Professional background, academic foundation and technology interests of Ntlahla Nongciki."
+>
+  <section class="about-page">
+    <header class="about-intro">
+      <p class="eyebrow">Profile / About</p>
+      <h1>A foundation in technology.<br /><em>A focus on meaningful solutions.</em></h1>
+      <p class="lead">
+        Ntlahla Nongciki is a technology professional with an academic
+        foundation in Information Technology and a practical interest in
+        developing digital solutions to real-world challenges.
+      </p>
+    </header>
+
+    <section class="profile-section">
+      <div class="section-label">
+        <span>01</span>
+        <p>Professional profile</p>
+      </div>
+      <div class="section-content">
+        <h2>Technology with a practical purpose.</h2>
+        <p>
+          His interests span software development, application architecture,
+          database systems and the integration of technology into practical
+          workflows. His approach combines technical problem-solving with
+          an appreciation for usability, reliability and the needs of the
+          people who use digital systems.
+        </p>
+        <p>
+          Through academic and collaborative projects, he has gained
+          experience working across different stages of software
+          development, from understanding requirements to implementing
+          application features and resolving technical challenges.
+        </p>
+      </div>
+    </section>
+
+    <section class="profile-section">
+      <div class="section-label">
+        <span>02</span>
+        <p>Academic foundation</p>
+      </div>
+      <div class="section-content">
+        <h2>Bachelor of Information Technology</h2>
+        <p class="institution">Nelson Mandela University</p>
+        <p>
+          Ntlahla completed a Bachelor of Information Technology,
+          establishing a foundation across programming, software
+          development, databases, computer networks, operating systems
+          and information technology management.
+        </p>
+
+        <div class="academic-highlights">
+          <div>
+            <strong>77.26%</strong>
+            <span>Academic average</span>
+          </div>
+          <div>
+            <strong>17</strong>
+            <span>Distinctions</span>
+          </div>
+          <div>
+            <strong>27</strong>
+            <span>Modules completed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-section">
+      <div class="section-label">
+        <span>03</span>
+        <p>Technical capabilities</p>
+      </div>
+      <div class="section-content">
+        <h2>Across the software development landscape.</h2>
+        <p>
+          His technical experience includes working with programming
+          languages, modern application frameworks, relational databases
+          and external service integrations.
+        </p>
+
+        <div class="capability-list">
+          <div>
+            <h3>Programming</h3>
+            <p>C#, Java, Python, JavaScript and SQL</p>
+          </div>
+          <div>
+            <h3>Application development</h3>
+            <p>React, React Native, ASP.NET Core Web API and Bootstrap</p>
+          </div>
+          <div>
+            <h3>Data and integration</h3>
+            <p>PostgreSQL, Supabase, SQL Server, Entity Framework Core and API integrations</p>
+          </div>
+          <div>
+            <h3>Development practices</h3>
+            <p>Git, GitHub, application troubleshooting and collaborative development</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-section">
+      <div class="section-label">
+        <span>04</span>
+        <p>Professional interests</p>
+      </div>
+      <div class="section-content">
+        <h2>Curiosity beyond the code.</h2>
+        <p>
+          Ntlahla is interested in how technology can improve processes,
+          support better decisions and address challenges within
+          communities and organisations.
+        </p>
+        <p>
+          His broader interests include digital innovation, cybersecurity,
+          emerging technologies and the responsible application of
+          technology.
+        </p>
+      </div>
+    </section>
+
+    <section class="profile-section philosophy-section">
+      <div class="section-label">
+        <span>05</span>
+        <p>Professional philosophy</p>
+      </div>
+      <div class="section-content">
+        <h2>Useful technology is intentional technology.</h2>
+        <p>
+          Good technology is not defined solely by its complexity.
+          It should address a genuine need, be understandable to its users
+          and be developed with care for its long-term usefulness.
+        </p>
+      </div>
+    </section>
+  </section>
+</BaseLayout>
+
+<style>
+  .about-page {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 100px var(--page-gutter) 120px;
+  }
+
+  .about-intro {
+    max-width: 1000px;
+    padding-bottom: 80px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .eyebrow {
+    color: var(--color-accent);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 32px 0;
+    font-family: var(--font-heading);
+    font-size: clamp(48px, 6.5vw, 82px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+  }
+
+  h1 em {
+    color: var(--color-accent);
+    font-weight: 400;
+  }
+
+  .lead {
+    max-width: 680px;
+    color: var(--color-text-muted);
+    font-size: 19px;
+    line-height: 1.8;
+  }
+
+  .profile-section {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 48px;
+    padding: 64px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .section-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+  }
+
+  .section-label span {
+    color: var(--color-accent);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .section-label p {
+    margin: 0;
+  }
+
+  .section-content {
+    max-width: 760px;
+  }
+
+  .section-content h2 {
+    margin: 0 0 24px;
+    font-family: var(--font-heading);
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .section-content > p {
+    color: var(--color-text-muted);
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .institution {
+    color: var(--color-accent) !important;
+    font-weight: 600;
+  }
+
+  .academic-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .academic-highlights div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .academic-highlights strong {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 400;
+  }
+
+  .academic-highlights span {
+    color: var(--color-text-muted);
+    font-size: 13px;
+  }
+
+  .capability-list {
+    margin-top: 36px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .capability-list div {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .capability-list h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .capability-list p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .philosophy-section {
+    border-bottom: 0;
+  }
+
+  @media (max-width: 760px) {
+    .about-page {
+      padding-top: 64px;
+    }
+
+    .about-intro {
+      padding-bottom: 56px;
+    }
+
+    .profile-section {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 44px 0;
+    }
+
+    .academic-highlights {
+      gap: 16px;
+    }
+
+    .academic-highlights strong {
+      font-size: 28px;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .academic-highlights {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+</style>

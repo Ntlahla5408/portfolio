@@ -1,0 +1,137 @@
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-identity">
+      <a class="footer-wordmark" href="/" aria-label="Back to homepage">
+        NN<span>.</span>
+      </a>
+      <p>
+        Thoughtful technology.<br />
+        Meaningful solutions.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-group">
+        <span class="footer-heading">Explore</span>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/background">Background</a>
+      </div>
+
+      <div class="footer-group">
+        <span class="footer-heading">Connect</span>
+        <a href="https://www.linkedin.com/in/ntlahla-nongciki/" target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+        <a href="https://github.com/ntlahla-nongciki" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+        <a href="/contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© {new Date().getFullYear()} Ntlahla Nongciki</span>
+    <span>Designed with intention.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 70px var(--page-gutter) 25px;
+    background: var(--color-background);
+  }
+
+  .footer-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-bottom: 65px;
+  }
+
+  .footer-wordmark {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -2px;
+  }
+
+  .footer-wordmark span {
+    color: var(--color-accent);
+  }
+
+  .footer-identity p {
+    margin-top: 15px;
+    color: var(--color-text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: clamp(50px, 10vw, 140px);
+  }
+
+  .footer-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .footer-heading {
+    margin-bottom: 8px;
+    color: var(--color-accent);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .footer-group a {
+    color: var(--color-text-muted);
+    font-size: 11px;
+    transition: color var(--transition-fast);
+  }
+
+  .footer-group a:hover,
+  .footer-bottom a:hover {
+    color: var(--color-accent);
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 10px;
+  }
+
+  @media (max-width: 600px) {
+    .site-footer {
+      padding-top: 55px;
+    }
+
+    .footer-main {
+      flex-direction: column;
+      gap: 40px;
+      padding-bottom: 45px;
+    }
+
+    .footer-links {
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .footer-bottom {
+      flex-wrap: wrap;
+      font-size: 9px;
+    }
+  }
+</style>

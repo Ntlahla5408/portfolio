@@ -1,0 +1,87 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import { projects } from "../data/projects";
+---
+
+<BaseLayout
+  title="Selected Projects — Ntlahla Nongciki"
+  description="A collection of software development projects and technology initiatives."
+>
+  <section class="projects-page">
+    <div class="page-intro">
+      <p class="eyebrow">Portfolio / Selected work</p>
+      <h1>Projects &amp;<br /><em>Experiments.</em></h1>
+      <p class="intro-text">
+        A collection of projects exploring software development,
+        digital systems and practical problem-solving.
+      </p>
+    </div>
+
+    <div class="project-archive">
+      {projects.map((project) => (
+        <ProjectCard {...project} />
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .projects-page {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 100px var(--page-gutter) 120px;
+  }
+
+  .page-intro {
+    max-width: 760px;
+    padding-bottom: 64px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .eyebrow {
+    color: var(--color-accent);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 28px 0;
+    font-family: var(--font-heading);
+    font-size: clamp(52px, 7vw, 88px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+  }
+
+  h1 em {
+    color: var(--color-accent);
+    font-weight: 400;
+  }
+
+  .intro-text {
+    max-width: 540px;
+    color: var(--color-text-muted);
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .project-archive {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding-top: 48px;
+  }
+
+  @media (max-width: 760px) {
+    .projects-page {
+      padding-top: 64px;
+    }
+
+    .project-archive {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,157 @@
+
+---
+interface Props {
+  number: string;
+  title: string;
+  category: string;
+  status: string;
+  description: string;
+  role: string;
+  technologies: string[];
+  href?: string;
+}
+
+const {
+  number,
+  title,
+  category,
+  status,
+  description,
+  role,
+  technologies,
+  href,
+} = Astro.props;
+---
+
+<article class="project-card">
+  <div class="card-topline">
+    <span>{number} / SELECTED PROJECT</span>
+    <span class="project-status">{status}</span>
+  </div>
+
+  <div class="project-content">
+    <p class="project-category">{category}</p>
+
+    <h3>{title}</h3>
+
+    <p class="project-description">{description}</p>
+
+    <div class="project-role">
+      <span class="detail-label">CONTRIBUTION</span>
+      <p>{role}</p>
+    </div>
+  </div>
+
+  <div class="card-bottom">
+    <div class="technology-list">
+      {technologies.map((technology) => (
+        <span>{technology}</span>
+      ))}
+    </div>
+
+    {href && (
+      <a href={href} target="_blank" rel="noopener noreferrer">
+        View project ↗
+      </a>
+    )}
+  </div>
+</article>
+
+<style>
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 390px;
+    padding: 28px;
+    border: 1px solid var(--color-border);
+    background: var(--color-background);
+    transition: border-color var(--transition-fast);
+  }
+
+  .project-card:hover {
+    border-color: var(--color-accent);
+  }
+
+  .card-topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: var(--color-text-muted);
+    font-size: 9px;
+    letter-spacing: 0.1em;
+  }
+
+  .project-status {
+    color: var(--color-accent);
+    text-transform: uppercase;
+  }
+
+  .project-content {
+    padding: 38px 0;
+  }
+
+  .project-category,
+  .detail-label {
+    color: var(--color-accent);
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  h3 {
+    margin: 15px 0;
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 3vw, 40px);
+    font-weight: 400;
+    letter-spacing: -0.04em;
+  }
+
+  .project-description {
+    max-width: 460px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .project-role {
+    margin-top: 26px;
+  }
+
+  .project-role p {
+    margin: 8px 0 0;
+    font-size: 12px;
+  }
+
+  .card-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .technology-list span {
+    padding: 7px 9px;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 9px;
+  }
+
+  .card-bottom a {
+    align-self: flex-start;
+    color: var(--color-accent);
+    font-size: 11px;
+  }
+
+  .card-bottom a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+</style>

@@ -1,0 +1,103 @@
+
+---
+const navigation = [
+  { label: "About", href: "/about" },
+  { label: "Selected work", href: "/projects" },
+  { label: "Background", href: "/background" },
+  { label: "Contact", href: "/contact" },
+];
+---
+
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="Ntlahla Nongciki — Home">
+    NN<span>.</span>
+  </a>
+
+  <nav aria-label="Main navigation">
+    {navigation.map((item) => (
+      <a href={item.href}>{item.label}</a>
+    ))}
+  </nav>
+
+  <a class="header-contact" href="/contact">
+    Let's connect <span aria-hidden="true">↗</span>
+  </a>
+</header>
+
+<style>
+  .site-header {
+    width: 100%;
+    max-width: var(--container-width);
+    min-height: 84px;
+    margin: 0 auto;
+    padding: 0 var(--page-gutter);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .wordmark {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -2px;
+  }
+
+  .wordmark span {
+    color: var(--color-accent);
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+  }
+
+  nav a,
+  .header-contact {
+    font-size: 11px;
+    letter-spacing: 0.035em;
+    transition: color var(--transition-fast);
+  }
+
+  nav a {
+    color: var(--color-text-muted);
+  }
+
+  nav a:hover,
+  .header-contact:hover {
+    color: var(--color-accent);
+  }
+
+  .header-contact {
+    color: var(--color-text);
+  }
+
+  .header-contact span {
+    margin-left: 8px;
+    color: var(--color-accent);
+  }
+
+  @media (max-width: 700px) {
+    .site-header {
+      min-height: 76px;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 15px;
+      padding-bottom: 15px;
+    }
+
+    nav {
+      order: 3;
+      width: 100%;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    nav a,
+    .header-contact {
+      font-size: 10px;
+    }
+  }
+</style>
